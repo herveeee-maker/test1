@@ -1,0 +1,26 @@
+/* Style for a heading */
+h1 {
+  color: #333; /* Dark gray text */
+  font-family: Arial, sans-serif;
+  font-size: 2.5em; /* Relative font size */
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Style for a paragraph */
+p {
+  font-family: Georgia, serif;
+  font-size: 1em;
+  line-height: 1.6; /* Spacing between lines */
+  color: #555; /* Medium gray text */
+}
+
+/* Style for a link */
+a {
+  color: #007bff; /* Blue link color */
+  text-decoration: none; /* Remove underline */
+}
+
+a:hover {
+  text-decoration: underline; /* Add underline on hover */
+}
